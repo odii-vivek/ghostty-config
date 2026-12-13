@@ -1,0 +1,44 @@
+# Monokai Pro Spectrum (built into Ghostty), with a deeper background and orange cursor.
+theme = Monokai Pro Spectrum
+background = #11100F
+cursor-color = #FF7700
+
+# Courier Prime. To go back to the macOS font, swap these two lines.
+font-family = Courier Prime
+# font-family = Menlo
+font-size = 20
+# A light macOS-only stroke boost, so Menlo reads more confidently.
+font-thicken = true
+font-thicken-strength = 35
+
+# Show the wallpaper softly without sacrificing code readability.
+background-opacity = 0.7
+background-opacity-cells = false
+background-blur = 20
+
+# Comfortable spacing without wasting screen area.
+window-padding-x = 10
+window-padding-y = 8
+window-inherit-font-size = true
+
+# The editor changes the cursor by mode; the shell starts with a blinking underline.
+cursor-style = underline
+cursor-style-blink = true
+
+# Cursor trail and ripple from sahaj-b/ghostty-cursor-shaders (cloned to ~/.config/ghostty/shaders).
+# Other options: cursor_tail.glsl (comet), cursor_sweep.glsl, sonic_boom_cursor.glsl.
+custom-shader = shaders/ghostty/cursor_warp.glsl
+custom-shader = shaders/ghostty/ripple_cursor.glsl
+# Keep the trail animating when the window is unfocused (line cursor otherwise freezes it).
+custom-shader-animation = always
+
+# Restore windows naturally after reopening Ghostty.
+window-save-state = always
+
+# macOS window chrome: transparent titlebar, no traffic-light buttons (Cmd+W / Cmd+Q still work).
+macos-titlebar-style = transparent
+macos-window-buttons = hidden
+macos-titlebar-proxy-icon = hidden
+title = " "
+# Fullscreen without macOS's native animation. Native fullscreen turns background transparency off.
+macos-non-native-fullscreen = true

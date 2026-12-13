@@ -1,0 +1,25 @@
+# A Ghostty recreation of the Naysayer / Jonathan Blow-inspired Emacs palette.
+# Deep green-blue background, warm text, green comments and teal accents.
+palette = 0=#052329
+palette = 1=#cc6666
+palette = 2=#44b340
+palette = 3=#d1b897
+palette = 4=#108090
+palette = 5=#b080d0
+palette = 6=#2ec09c
+palette = 7=#d0c0a0
+palette = 8=#183848
+palette = 9=#ff7777
+palette = 10=#90ee90
+palette = 11=#e6db74
+palette = 12=#20d0e0
+palette = 13=#d0a0ff
+palette = 14=#80f0e0
+palette = 15=#ffffff
+
+background = #052329
+foreground = #d0c0a0
+cursor-color = #90c090
+cursor-text = #052329
+selection-background = #174a4a
+selection-foreground = #ffffff
